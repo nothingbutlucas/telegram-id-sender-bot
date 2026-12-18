@@ -109,8 +109,5 @@ async def handle_ver_codigo(update, context):
     )
 
 
-while __name__ == "__main__":
-    try:
-        main()
-    except Exception as e:
-        log.error(e)
+if __name__ == "__main__":
+    main()
